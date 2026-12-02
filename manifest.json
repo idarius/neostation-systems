@@ -1,6 +1,6 @@
 {
   "neostation_minimum_version": "0.9.4",
-  "latest_version": "0.3.10",
+  "latest_version": "0.3.11",
   "systems": [
     "2600",
     "32x",
@@ -17,6 +17,7 @@
     "arc",
     "ard",
     "ast",
+    "atari800",
     "aw",
     "bbcmicro",
     "c64",
@@ -60,6 +61,7 @@
     "md-hacks",
     "mini",
     "mo2",
+    "model2",
     "msx",
     "music",
     "n64",
